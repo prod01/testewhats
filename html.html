@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirect WhatsApp</title>
+</head>
+<body>
+  <button onclick="redirectWhatsApp()">Chamar no WhatsApp</button>
+
+  <script>
+    function redirectWhatsApp() {
+      // número no formato internacional (exemplo: +55 para Brasil)
+      const phoneNumber = "5531984591517"; 
+      const message = "Olá, vim pelo seu site!";
+      
+      // Monta a URL do WhatsApp
+      const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+      
+      // Redireciona
+      window.location.href = url;
+    }
+  </script>
+</body>
+</html>
